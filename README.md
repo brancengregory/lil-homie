@@ -1,9 +1,5 @@
 # Lil Homies
 
-```{r}
-print("test")
-```
-
 ## Specs
 
 ### Goals
